@@ -29,6 +29,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: 🧼 lint renovate config
-        uses: suzuki-shunsuke/github-action-renovate-config-validator@v2.4.1
+        uses: suzuki-shunsuke/github-action-renovate-config-validator@v2.5.0
         with:
           config_file_path: "renovate.json"
