@@ -43,15 +43,15 @@ references:
   commentId: T:Markdown.ColorCode.MarkdownPipelineBuilderExtensions
   fullName: Markdown.ColorCode.MarkdownPipelineBuilderExtensions
   nameWithType: MarkdownPipelineBuilderExtensions
-- uid: Markdown.ColorCode.MarkdownPipelineBuilderExtensions.UseColorCode(MarkdownPipelineBuilder,Markdown.ColorCode.HtmlFormatterType,System.Nullable{StyleDictionary},System.Nullable{IEnumerable{ILanguage}},System.Nullable{System.String})
-  name: UseColorCode(MarkdownPipelineBuilder, HtmlFormatterType, Nullable<StyleDictionary>, Nullable<IEnumerable<ILanguage>>, Nullable<String>)
-  href: api/Markdown.ColorCode.MarkdownPipelineBuilderExtensions.html#Markdown_ColorCode_MarkdownPipelineBuilderExtensions_UseColorCode_MarkdownPipelineBuilder_Markdown_ColorCode_HtmlFormatterType_System_Nullable_StyleDictionary__System_Nullable_IEnumerable_ILanguage___System_Nullable_System_String__
-  commentId: M:Markdown.ColorCode.MarkdownPipelineBuilderExtensions.UseColorCode(MarkdownPipelineBuilder,Markdown.ColorCode.HtmlFormatterType,System.Nullable{StyleDictionary},System.Nullable{IEnumerable{ILanguage}},System.Nullable{System.String})
-  name.vb: UseColorCode(MarkdownPipelineBuilder, HtmlFormatterType, Nullable(Of StyleDictionary), Nullable(Of IEnumerable(Of ILanguage)), Nullable(Of String))
-  fullName: Markdown.ColorCode.MarkdownPipelineBuilderExtensions.UseColorCode(MarkdownPipelineBuilder, Markdown.ColorCode.HtmlFormatterType, System.Nullable<StyleDictionary>, System.Nullable<IEnumerable<ILanguage>>, System.Nullable<System.String>)
-  fullName.vb: Markdown.ColorCode.MarkdownPipelineBuilderExtensions.UseColorCode(MarkdownPipelineBuilder, Markdown.ColorCode.HtmlFormatterType, System.Nullable(Of StyleDictionary), System.Nullable(Of IEnumerable(Of ILanguage)), System.Nullable(Of System.String))
-  nameWithType: MarkdownPipelineBuilderExtensions.UseColorCode(MarkdownPipelineBuilder, HtmlFormatterType, Nullable<StyleDictionary>, Nullable<IEnumerable<ILanguage>>, Nullable<String>)
-  nameWithType.vb: MarkdownPipelineBuilderExtensions.UseColorCode(MarkdownPipelineBuilder, HtmlFormatterType, Nullable(Of StyleDictionary), Nullable(Of IEnumerable(Of ILanguage)), Nullable(Of String))
+- uid: Markdown.ColorCode.MarkdownPipelineBuilderExtensions.UseColorCode(Markdig.MarkdownPipelineBuilder,Markdown.ColorCode.HtmlFormatterType,ColorCode.Styling.StyleDictionary,System.Collections.Generic.IEnumerable{ColorCode.ILanguage},System.String)
+  name: UseColorCode(MarkdownPipelineBuilder, HtmlFormatterType, StyleDictionary?, IEnumerable<ILanguage>?, string?)
+  href: api/Markdown.ColorCode.MarkdownPipelineBuilderExtensions.html#Markdown_ColorCode_MarkdownPipelineBuilderExtensions_UseColorCode_Markdig_MarkdownPipelineBuilder_Markdown_ColorCode_HtmlFormatterType_ColorCode_Styling_StyleDictionary_System_Collections_Generic_IEnumerable_ColorCode_ILanguage__System_String_
+  commentId: M:Markdown.ColorCode.MarkdownPipelineBuilderExtensions.UseColorCode(Markdig.MarkdownPipelineBuilder,Markdown.ColorCode.HtmlFormatterType,ColorCode.Styling.StyleDictionary,System.Collections.Generic.IEnumerable{ColorCode.ILanguage},System.String)
+  name.vb: UseColorCode(MarkdownPipelineBuilder, HtmlFormatterType, StyleDictionary, IEnumerable(Of ILanguage), String)
+  fullName: Markdown.ColorCode.MarkdownPipelineBuilderExtensions.UseColorCode(Markdig.MarkdownPipelineBuilder, Markdown.ColorCode.HtmlFormatterType, ColorCode.Styling.StyleDictionary?, System.Collections.Generic.IEnumerable<ColorCode.ILanguage>?, string?)
+  fullName.vb: Markdown.ColorCode.MarkdownPipelineBuilderExtensions.UseColorCode(Markdig.MarkdownPipelineBuilder, Markdown.ColorCode.HtmlFormatterType, ColorCode.Styling.StyleDictionary, System.Collections.Generic.IEnumerable(Of ColorCode.ILanguage), String)
+  nameWithType: MarkdownPipelineBuilderExtensions.UseColorCode(MarkdownPipelineBuilder, HtmlFormatterType, StyleDictionary?, IEnumerable<ILanguage>?, string?)
+  nameWithType.vb: MarkdownPipelineBuilderExtensions.UseColorCode(MarkdownPipelineBuilder, HtmlFormatterType, StyleDictionary, IEnumerable(Of ILanguage), String)
 - uid: Markdown.ColorCode.MarkdownPipelineBuilderExtensions.UseColorCode*
   name: UseColorCode
   href: api/Markdown.ColorCode.MarkdownPipelineBuilderExtensions.html#Markdown_ColorCode_MarkdownPipelineBuilderExtensions_UseColorCode_

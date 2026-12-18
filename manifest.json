@@ -1,5 +1,5 @@
 {
-  "homepages": [],
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
   "source_base_path": "/github/workspace/docs",
   "xrefmap": "xrefmap.yml",
   "files": [
@@ -9,70 +9,71 @@
         "resource": {
           "relative_path": "index.json"
         }
-      },
-      "is_incremental": false
+      }
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "../site/yml/api/Markdown.ColorCode.HtmlFormatterType.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Markdown.ColorCode.HtmlFormatterType.html",
-          "hash": "LcmixfTWVNK0YSrWij00sg=="
+          "relative_path": "api/Markdown.ColorCode.HtmlFormatterType.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Markdown.ColorCode.HtmlFormatterType",
+      "Summary": "<p sourcefile=\"../site/yml/api/Markdown.ColorCode.HtmlFormatterType.yml\" sourcestartlinenumber=\"1\">The type of HTML formatter to use when converting markdown code blocks to HTML.</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "../site/yml/api/Markdown.ColorCode.MarkdownPipelineBuilderExtensions.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Markdown.ColorCode.MarkdownPipelineBuilderExtensions.html",
-          "hash": "tUUIMqZbojG1mN3EJ69B3w=="
+          "relative_path": "api/Markdown.ColorCode.MarkdownPipelineBuilderExtensions.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Markdown.ColorCode.MarkdownPipelineBuilderExtensions",
+      "Summary": "<p sourcefile=\"../site/yml/api/Markdown.ColorCode.MarkdownPipelineBuilderExtensions.yml\" sourcestartlinenumber=\"1\">Extensions for adding ColorCode code colorization to the Markdig <xref href=\"Markdig.MarkdownPipelineBuilder\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "../site/yml/api/Markdown.ColorCode.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Markdown.ColorCode.html",
-          "hash": "IANpWq8GnJel9d0KaaOegQ=="
+          "relative_path": "api/Markdown.ColorCode.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Markdown.ColorCode",
+      "Summary": null
     },
     {
       "type": "Toc",
       "source_relative_path": "../site/yml/api/toc.yml",
       "output": {
         ".html": {
-          "relative_path": "api/toc.html",
-          "hash": "wxESJsJJRJLmq4cBo2KXzQ=="
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
-      "log_codes": [
-        "InvalidFileLink"
-      ],
       "type": "Conceptual",
       "source_relative_path": "index.md",
       "output": {
         ".html": {
-          "relative_path": "index.html",
-          "hash": "i5Dwa8MCavVLSZNxiRjctQ=="
+          "relative_path": "index.html"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
@@ -80,58 +81,15 @@
       "source_relative_path": "toc.yml",
       "output": {
         ".html": {
-          "relative_path": "toc.html",
-          "hash": "3rJU0hQcE+s0Ws5sRlYL/w=="
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
         }
       },
-      "is_incremental": false,
       "version": ""
     }
   ],
-  "incremental_info": [
-    {
-      "status": {
-        "can_incremental": false,
-        "details": "Cannot build incrementally because last build info is missing.",
-        "incrementalPhase": "build",
-        "total_file_count": 0,
-        "skipped_file_count": 0,
-        "full_build_reason_code": "NoAvailableBuildCache"
-      },
-      "processors": {
-        "ConceptualDocumentProcessor": {
-          "can_incremental": false,
-          "incrementalPhase": "build",
-          "total_file_count": 1,
-          "skipped_file_count": 0
-        },
-        "ManagedReferenceDocumentProcessor": {
-          "can_incremental": false,
-          "incrementalPhase": "build",
-          "total_file_count": 3,
-          "skipped_file_count": 0
-        },
-        "TocDocumentProcessor": {
-          "can_incremental": false,
-          "details": "Processor TocDocumentProcessor cannot support incremental build because the processor doesn't implement ISupportIncrementalDocumentProcessor interface.",
-          "incrementalPhase": "build",
-          "total_file_count": 0,
-          "skipped_file_count": 0
-        }
-      }
-    },
-    {
-      "status": {
-        "can_incremental": false,
-        "details": "Cannot support incremental post processing, the reason is: should not trace intermediate info.",
-        "incrementalPhase": "postProcessing",
-        "total_file_count": 0,
-        "skipped_file_count": 0
-      },
-      "processors": {}
-    }
-  ],
-  "version_info": {},
   "groups": [
     {
       "xrefmap": "xrefmap.yml"
